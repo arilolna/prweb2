@@ -1,0 +1,15 @@
+{
+  "name": "pharmacy-core",
+  "version": "1.0.0",
+  "description": "Типізоване ядро онлайн-аптеки (практична робота № 2, варіант 5)",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
